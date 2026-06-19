@@ -88,19 +88,35 @@ http://127.0.0.1:5000
 screenova_project/
 
 ├── app.py                  # Main Flask backend
+
 ├── users.json              # Registered user data
+
 ├── usage.json              # Daily screen time logs
+
 ├── detox_limits.json       # Per-user detox limits
+
 ├── static/
+
 │   ├── style.css
+
 │   ├── script.js
+
 │   └── sw.js               # Service Worker for push notifications
+
 └── templates/
+
 ├── home.html
+
 ├── login.html
+
 ├── register.html
+
 ├── dashboard.html
+
 ├── usage.html
+
 ├── analytics.html
+
 ├── detox.html
+
 └── chatbot.html
