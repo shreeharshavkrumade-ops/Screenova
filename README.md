@@ -1,5 +1,5 @@
 # Screenova
- Digital Wellness System - Screen time tracker and detox manager
+ Digital wellness and social media addiction analyzer - Screen time tracker and detox manager
 # 🌿 Screenova — Digital Wellness System
 
 > **SE IT-B | Semester 4 Mini Project | AY 2025–26**
